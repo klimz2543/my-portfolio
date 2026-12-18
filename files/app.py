@@ -28,6 +28,7 @@ PROJECTS = [
         "tags": ["Python", "Streamlit"],
         "link": "https://github.com/yourname/project1",
         "PDF": "project.pdf", 
+        "image": "",
     },
     {
         "name": "ชื่อโปรเจกต์ 2",
