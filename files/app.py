@@ -19,8 +19,6 @@ PROFILE = {
         "เกิดวันที่ 9 พฤษภาคม 2543\n"
         "อายุ 26 ปี\n"
         "บ้านเลขที่ 10/9 หมู่ 3 แขวงโคกแผด เขตหนองจอก กรุงเทพมหานคร"
-
-        
     ),
     "about_photo": "",  # รูปประกอบส่วนเกี่ยวกับฉัน (เว้นว่างได้)
     "resume_url": "",   # ลิงก์เรซูเม่ (เว้นว่างได้)
@@ -45,7 +43,7 @@ PROJECTS = [
         "description": "ระบบตรวจจับ แจ้งเตือนและแสดงผลเรือและคนบนเรือโดยใช้ YOLOv8 และ ByteTrack นี้ ได้รับการพัฒนาขึ้นเพื่อเพิ่มประสิทธิภาพในการตรวจสอบและเก็บข้อมูลการเดินทางทางน้ำ โดยเน้นการตรวจจับเรือและคนบนเรือ",
         "tags": ["Python", "YOLOv8", "ByteTrack", "Streamlit"],
         "link": "https://github.com/klimz2543/Project2yolo",
-        "image": "",  # ชื่อไฟล์รูปตัวอย่างผลงาน เช่น "project1.png"
+        "images": ["", "", ""],  # ชื่อไฟล์รูปได้สูงสุด 3 รูป เช่น ["p1.png", "p2.png", "p3.png"]
         "pdf": "project.pdf",
     },
 ]
@@ -217,7 +215,11 @@ header[data-testid="stHeader"] {display:none;}
 
 /* Projects */
 .block-container [data-testid="stVerticalBlockBorderWrapper"] {background:var(--cream); border:none !important; border-radius:28px; padding:.7rem;}
-.pimg {width:100%; height:200px; border-radius:20px; object-fit:cover; margin-bottom:.7rem;}
+.pgrid {display:grid; grid-template-columns:2fr 1fr; grid-template-rows:1fr 1fr; gap:.5rem; height:250px; margin-bottom:.7rem;}
+.pgrid > * {width:100%; height:100%; min-height:0; border-radius:16px; object-fit:cover; display:flex;}
+.pgrid > :first-child {grid-row:1 / span 2;}
+.pgrid .ph {font-size:.8rem;}
+.pgrid .ph big {font-size:1.5rem;}
 .ptitle {font-weight:700; font-size:1.1rem; margin:.2rem 0 .4rem 0; color:var(--dark) !important;}
 .pdesc {font-size:.93rem; opacity:.9; line-height:1.65;}
 
@@ -351,12 +353,17 @@ for i in range(0, len(PROJECTS), 2):
     row = st.columns(len(PROJECTS[i : i + 2]))
     for col, p in zip(row, PROJECTS[i : i + 2]):
         with col.container(border=True):
-            src = img_src(p.get("image", ""))
-            pic = (
-                f"<img class='pimg' src='{src}'>"
-                if src
-                else "<div class='pimg ph'><big>🖼️</big>ใส่รูปตัวอย่างผลงาน<br>ที่ \"image\"</div>"
-            )
+            imgs = p.get("images") or ([p["image"]] if p.get("image") else [])
+            imgs = (list(imgs) + ["", "", ""])[:3]
+            cells = ""
+            for n, name in enumerate(imgs, 1):
+                src = img_src(name)
+                cells += (
+                    f"<img src='{src}'>"
+                    if src
+                    else f"<div class='ph'><big>🖼️</big>รูปที่ {n}</div>"
+                )
+            pic = f"<div class='pgrid'>{cells}</div>"
             st.markdown(
                 H(
                     f"""
