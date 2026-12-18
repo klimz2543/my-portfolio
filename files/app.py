@@ -175,12 +175,6 @@ header[data-testid="stHeader"] {display:none;}
 .role-card b {font-size:1.1rem; color:var(--dark) !important;}
 .role-card p {margin:.5rem 0 0 0; opacity:.85; line-height:1.6;}
 
-/* Stats */
-.stats {display:flex; gap:1rem; margin:1.4rem 0 .2rem 0; flex-wrap:wrap;}
-.stat {flex:1; min-width:120px; text-align:center; padding:.9rem .5rem; border-radius:22px; background:var(--cream);}
-.stat b {display:block; font-size:1.8rem; color:var(--dark) !important;}
-.stat span {font-size:.85rem; opacity:.75;}
-
 /* Section pill header */
 .pill {background:var(--dark); border-radius:999px; text-align:center; font-weight:700; font-size:1.2rem;
   padding:.7rem 1rem; margin:2.4rem 0 1.1rem 0;}
@@ -297,22 +291,6 @@ st.markdown(
 )
 if PROFILE.get("resume_url"):
     st.link_button("📄 ดาวน์โหลดเรซูเม่", PROFILE["resume_url"])
-
-# ---------- Stats ----------
-n_skills = sum(len(v) for v in SKILLS.values())
-st.markdown(
-    H(
-        f"""
-<div class="stats">
-  <div class="stat"><b>{len(PROJECTS)}</b><span>ผลงาน</span></div>
-  <div class="stat"><b>{n_skills}</b><span>ทักษะ</span></div>
-  <div class="stat"><b>{len(EXPERIENCE)}</b><span>ประสบการณ์</span></div>
-  <div class="stat"><b>{len(EDUCATION)}</b><span>วุฒิการศึกษา</span></div>
-</div>
-"""
-    ),
-    unsafe_allow_html=True,
-)
 
 # ---------- About ----------
 st.markdown(pill("about", "เกี่ยวกับฉัน"), unsafe_allow_html=True)
