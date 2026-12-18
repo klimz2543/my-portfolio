@@ -215,13 +215,13 @@ header[data-testid="stHeader"] {display:none;}
 
 /* Projects */
 .block-container [data-testid="stVerticalBlockBorderWrapper"] {background:var(--cream); border:none !important; border-radius:28px; padding:.7rem;}
-.pgrid {display:grid; grid-template-columns:2fr 1fr; grid-template-rows:1fr 1fr; gap:.5rem; height:250px; margin-bottom:.7rem;}
-.pgrid > * {width:100%; height:100%; min-height:0; border-radius:16px; object-fit:cover; display:flex;}
-.pgrid > :first-child {grid-row:1 / span 2;}
-.pgrid .ph {font-size:.8rem;}
-.pgrid .ph big {font-size:1.5rem;}
+.pgrid {display:grid; grid-template-columns:repeat(3, 1fr); gap:.6rem; margin-bottom:.8rem;}
+.pgrid > * {width:100%; height:200px; min-height:0; border-radius:16px; object-fit:cover; display:block;}
+.pgrid .ph {display:flex; font-size:.8rem;}
+.pgrid .ph big {font-size:1.6rem;}
 .ptitle {font-weight:700; font-size:1.1rem; margin:.2rem 0 .4rem 0; color:var(--dark) !important;}
-.pdesc {font-size:.93rem; opacity:.9; line-height:1.65;}
+.pdesc {font-size:.93rem; opacity:.9; line-height:1.65; margin-bottom:.4rem;}
+.ptags {margin:.5rem 0 1.2rem 0;}
 
 /* ปุ่ม Streamlit */
 .block-container [data-testid^="stBase"] {background:var(--dark) !important; border:none !important; border-radius:999px !important;}
@@ -262,6 +262,7 @@ header[data-testid="stHeader"] {display:none;}
   .hero {grid-template-columns:1fr;}
   .name-pill {font-size:1.7rem;}
   .ritem {grid-template-columns:1fr; gap:.2rem;}
+  .pgrid > * {height:110px;}
   .navbar .brand {display:none;}
 }
 </style>
@@ -370,7 +371,7 @@ for i in range(0, len(PROJECTS), 2):
 {pic}
 <div class="ptitle">{esc(p['name'])}</div>
 <div class="pdesc">{esc(p.get('description', ''))}</div>
-<div>{tags_html(p.get('tags', []))}</div>
+<div class="ptags">{tags_html(p.get('tags', []))}</div>
 """
                 ),
                 unsafe_allow_html=True,
