@@ -4,7 +4,7 @@ import streamlit as st
 #  ✏️ แก้ไขข้อมูลของคุณตรงนี้ส่วนเดียว แล้วเว็บจะอัปเดตเอง
 # ============================================================
 PROFILE = {
-    "name": "Natthaphon Yaowalakไม่นะ",
+    "name": "Natthaphon Yaowalak",
     "title": "ตำแหน่ง / สิ่งที่คุณทำ เช่น Data Analyst",
     "tagline": "ประโยคสั้น ๆ แนะนำตัวคุณ",
     "photo": "",  # ใส่ path รูป เช่น "me.jpg" หรือ URL (เว้นว่างได้)
@@ -48,9 +48,9 @@ EXPERIENCE = [
 ]
 
 CONTACT = {
-    "Email": "you@example.com",
-    "GitHub": "https://github.com/yourname",
-    "LinkedIn": "https://linkedin.com/in/yourname",
+    "Email": "limxis5555@gmail.com",
+    "GitHub": "https://github.com/klimz2543",
+    "Facebook": "https://web.facebook.com/natthaphon.yaowalux",
 }
 # ============================================================
 #  ส่วนล่างนี้คือโค้ดแสดงผล ไม่ต้องแก้ก็ได้
