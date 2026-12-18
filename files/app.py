@@ -130,13 +130,7 @@ for i in range(0, len(PROJECTS), 2):
                         mime="application/pdf",
                         key=f"pdf_{p['name']}",
                     )
-                    with st.expander("👁️ ดูตัวอย่างในหน้านี้"):
-                        b64 = base64.b64encode(pdf_bytes).decode()
-                        st.markdown(
-                            f'<iframe src="data:application/pdf;base64,{b64}" '
-                            f'width="100%" height="500" type="application/pdf"></iframe>',
-                            unsafe_allow_html=True,
-                        )
+                    
                 else:
                     st.caption(f"ไม่พบไฟล์ {p['pdf']}")
 # ---------- Experience ----------
