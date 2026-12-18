@@ -94,12 +94,12 @@ EDUCATION = [
 # รูปกิจกรรมและจิตอาสา: "group" ใช้จัดหมวด, "image" คือชื่อไฟล์รูปที่วางข้าง app.py
 # ต้องการเพิ่มรูป ให้คัดลอกบล็อก {...} ต่อท้ายได้เลย
 ACTIVITIES = [
-    {"group": "กิจกรรม", "title": "ชื่อกิจกรรม 1", "caption": "รายละเอียดสั้นๆ / วันที่", "image": "image4.jpg"},
-    {"group": "กิจกรรม", "title": "ชื่อกิจกรรม 2", "caption": "รายละเอียดสั้นๆ / วันที่", "image": "image5.jpg"},
-    {"group": "กิจกรรม", "title": "ชื่อกิจกรรม 3", "caption": "รายละเอียดสั้นๆ / วันที่", "image": "image6.jpg"},
-    {"group": "จิตอาสา", "title": "ชื่อกิจกรรมจิตอาสา 1", "caption": "รายละเอียดสั้นๆ / วันที่", "image": "image9.jpg"},
-    {"group": "จิตอาสา", "title": "ชื่อกิจกรรมจิตอาสา 2", "caption": "รายละเอียดสั้นๆ / วันที่", "image": "image8.jpg"},
-    {"group": "จิตอาสา", "title": "ชื่อกิจกรรมจิตอาสา 3", "caption": "รายละเอียดสั้นๆ / วันที่", "image": "image7.jpg"},
+    {"group": "กิจกรรม", "title": "TESA TOPGUN RALLY ", "caption": "ครั้งที่ 15", "image": "image4.jpg"},
+    {"group": "กิจกรรม", "title": "TESA TOPGUN RALLY", "caption": "ครั้งที่ 15", "image": "image5.jpg"},
+    {"group": "กิจกรรม", "title": "TESA TOPGUN RALLY", "caption": "ครั้งที่ 15", "image": "image6.jpg"},
+    {"group": "จิตอาสา", "title": "ช่วยเหลือผู้ประสบภัยน้ำท่วม", "caption": "จังหวัดอยุธยา", "image": "image9.jpg"},
+    {"group": "จิตอาสา", "title": "ช่วยเหลือผู้ประสบภัยน้ำท่วม", "caption": "จังหวัดอยุธยา", "image": "image8.jpg"},
+    {"group": "จิตอาสา", "title": "ช่วยเหลือผู้ประสบภัยน้ำท่วม", "caption": "จังหวัดอยุธยา", "image": "image7.jpg"},
 ]
 
 CONTACT = {
