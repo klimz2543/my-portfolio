@@ -23,7 +23,7 @@ SKILLS = {
 
 PROJECTS = [
     {
-        "name": ",
+        "name": "ลีม",
         "description": "อธิบายสั้น ๆ ว่าโปรเจกต์นี้ทำอะไร และผลลัพธ์เป็นอย่างไร",
         "tags": ["Python", "Streamlit"],
         "link": "https://github.com/yourname/project1",
