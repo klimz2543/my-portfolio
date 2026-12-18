@@ -28,7 +28,7 @@ PROJECTS = [
         "name": "ระบบตรวจจับ แจ้งเตือนและแสดงผลเรือและคนบนเรือโดยใช้ YOLOv8 และ ByteTrack",
         "description": "ระบบตรวจจับ แจ้งเตือนและแสดงผลเรือและคนบนเรือโดยใช้ YOLOv8 และ ByteTrack นี้ ได้รับการพัฒนาขึ้นเพื่อเพิ่มประสิทธิภาพในการตรวจสอบและเก็บข้อมูลการเดินทางทางน้ำ โดยเน้นการตรวจจับเรือและคนบนเรือ",
         "tags": ["Python", "Streamlit"],
-        "link": "https://github.com/yourname/project1", 
+        "link": "https://github.com/klimz2543/Project2yolo", 
         "image": "",
         "pdf": "project.pdf",
     },
@@ -53,7 +53,7 @@ EXPERIENCE = [
 
 CONTACT = {
     "Email": "limxis5555@gmail.com",
-    "GitHub": "https://github.com/klimz2543/Project2yolo.git",
+    "GitHub": "https://github.com/klimz2543",
     "Facebook": "https://web.facebook.com/natthaphon.yaowalux",
 }
 # ============================================================
