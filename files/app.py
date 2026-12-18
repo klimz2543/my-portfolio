@@ -53,7 +53,7 @@ EXPERIENCE = [
 
 CONTACT = {
     "Email": "limxis5555@gmail.com",
-    "GitHub": "https://github.com/klimz2543",
+    "GitHub": "https://github.com/klimz2543/Project2yolo.git",
     "Facebook": "https://web.facebook.com/natthaphon.yaowalux",
 }
 # ============================================================
