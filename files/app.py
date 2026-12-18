@@ -1,4 +1,6 @@
 import streamlit as st
+import base64
+from pathlib import Path
 
 # ============================================================
 #  ✏️ แก้ไขข้อมูลของคุณตรงนี้ส่วนเดียว แล้วเว็บจะอัปเดตเอง
@@ -26,9 +28,9 @@ PROJECTS = [
         "name": "ระบบตรวจจับ แจ้งเตือนและแสดงผลเรือและคนบนเรือโดยใช้ YOLOv8 และ ByteTrack",
         "description": "ระบบตรวจจับ แจ้งเตือนและแสดงผลเรือและคนบนเรือโดยใช้ YOLOv8 และ ByteTrack นี้ ได้รับการพัฒนาขึ้นเพื่อเพิ่มประสิทธิภาพในการตรวจสอบและเก็บข้อมูลการเดินทางทางน้ำ โดยเน้นการตรวจจับเรือและคนบนเรือ",
         "tags": ["Python", "Streamlit"],
-        "link": "https://github.com/yourname/project1",
-        "PDF": "project.pdf", 
+        "link": "https://github.com/yourname/project1", 
         "image": "",
+        "pdf": "project.pdf",
     },
     {
         "name": "ชื่อโปรเจกต์ 2",
@@ -36,6 +38,7 @@ PROJECTS = [
         "tags": ["SQL", "Dashboard"],
         "link": "",
         "image": "",
+        "pdf": "",
     },
 ]
 
@@ -115,6 +118,27 @@ for i in range(0, len(PROJECTS), 2):
             if p["link"]:
                 st.link_button("ดูผลงาน →", p["link"])
 
+            # ---- ส่วน PDF (เพิ่มใหม่) ----
+            if p.get("pdf"):
+                pdf_file = Path(__file__).parent / p["pdf"]
+                if pdf_file.exists():
+                    pdf_bytes = pdf_file.read_bytes()
+                    st.download_button(
+                        "📄 ดาวน์โหลด PDF",
+                        data=pdf_bytes,
+                        file_name=p["pdf"],
+                        mime="application/pdf",
+                        key=f"pdf_{p['name']}",
+                    )
+                    with st.expander("👁️ ดูตัวอย่างในหน้านี้"):
+                        b64 = base64.b64encode(pdf_bytes).decode()
+                        st.markdown(
+                            f'<iframe src="data:application/pdf;base64,{b64}" '
+                            f'width="100%" height="500" type="application/pdf"></iframe>',
+                            unsafe_allow_html=True,
+                        )
+                else:
+                    st.caption(f"ไม่พบไฟล์ {p['pdf']}")
 # ---------- Experience ----------
 st.header("ประสบการณ์")
 for e in EXPERIENCE:
