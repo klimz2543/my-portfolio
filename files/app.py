@@ -43,7 +43,7 @@ PROJECTS = [
         "description": "ระบบตรวจจับ แจ้งเตือนและแสดงผลเรือและคนบนเรือโดยใช้ YOLOv8 และ ByteTrack นี้ ได้รับการพัฒนาขึ้นเพื่อเพิ่มประสิทธิภาพในการตรวจสอบและเก็บข้อมูลการเดินทางทางน้ำ โดยเน้นการตรวจจับเรือและคนบนเรือ",
         "tags": ["Python", "YOLOv8", "ByteTrack", "Streamlit"],
         "link": "https://github.com/klimz2543/Project2yolo",
-        "images": ["", "", ""],  # ชื่อไฟล์รูปได้สูงสุด 3 รูป เช่น ["p1.png", "p2.png", "p3.png"]
+        "images": ["image1.png", "image2.png", "image3.png"],  # ชื่อไฟล์รูปได้สูงสุด 3 รูป เช่น ["p1.png", "p2.png", "p3.png"]
         "pdf": "project.pdf",
     },
 ]
