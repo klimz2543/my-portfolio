@@ -4,7 +4,7 @@ import streamlit as st
 #  ✏️ แก้ไขข้อมูลของคุณตรงนี้ส่วนเดียว แล้วเว็บจะอัปเดตเอง
 # ============================================================
 PROFILE = {
-    "name": "Natthaphon Yaowalakieie",
+    "name": "Natthaphon Yaowalakไม่นะ",
     "title": "ตำแหน่ง / สิ่งที่คุณทำ เช่น Data Analyst",
     "tagline": "ประโยคสั้น ๆ แนะนำตัวคุณ",
     "photo": "",  # ใส่ path รูป เช่น "me.jpg" หรือ URL (เว้นว่างได้)
