@@ -324,7 +324,7 @@ about_pic = (
     else "<div class='ph'><big>🖼️</big>ใส่รูปประกอบ<br>about_photo</div>"
 )
 st.markdown(
-    H(f"<div class='panel dark on-dark about'>{about_pic}<p>{esc(PROFILE['about'])}</p></div>"),
+    H(f"<div class='panel dark on-dark about'>{about_pic}<p>{esc(PROFILE['about']).replace(chr(10), '<br>')}</p></div>"),
     unsafe_allow_html=True,
 )
 
