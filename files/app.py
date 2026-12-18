@@ -91,6 +91,17 @@ EDUCATION = [
     },
 ]
 
+# รูปกิจกรรมและจิตอาสา: "group" ใช้จัดหมวด, "image" คือชื่อไฟล์รูปที่วางข้าง app.py
+# ต้องการเพิ่มรูป ให้คัดลอกบล็อก {...} ต่อท้ายได้เลย
+ACTIVITIES = [
+    {"group": "กิจกรรม", "title": "ชื่อกิจกรรม 1", "caption": "รายละเอียดสั้นๆ / วันที่", "image": ""},
+    {"group": "กิจกรรม", "title": "ชื่อกิจกรรม 2", "caption": "รายละเอียดสั้นๆ / วันที่", "image": ""},
+    {"group": "กิจกรรม", "title": "ชื่อกิจกรรม 3", "caption": "รายละเอียดสั้นๆ / วันที่", "image": ""},
+    {"group": "จิตอาสา", "title": "ชื่อกิจกรรมจิตอาสา 1", "caption": "รายละเอียดสั้นๆ / วันที่", "image": ""},
+    {"group": "จิตอาสา", "title": "ชื่อกิจกรรมจิตอาสา 2", "caption": "รายละเอียดสั้นๆ / วันที่", "image": ""},
+    {"group": "จิตอาสา", "title": "ชื่อกิจกรรมจิตอาสา 3", "caption": "รายละเอียดสั้นๆ / วันที่", "image": ""},
+]
+
 CONTACT = {
     "Email": "limxis5555@gmail.com",
     "GitHub": "https://github.com/klimz2543",
@@ -222,6 +233,15 @@ header[data-testid="stHeader"] {display:none;}
 .ritem .org {opacity:.8; font-size:.93rem; margin-bottom:.25rem;}
 .ritem .detail {font-size:.92rem; line-height:1.65;}
 
+/* Gallery กิจกรรม / จิตอาสา */
+.gtag {display:inline-block; background:var(--tan); color:var(--dark) !important; font-weight:700;
+  padding:.3rem 1.1rem; border-radius:999px; margin:.9rem 0 .7rem 0;}
+.gallery {display:grid; grid-template-columns:repeat(auto-fill,minmax(210px,1fr)); gap:1rem;}
+.gitem {background:var(--cream); border-radius:24px; padding:.6rem .6rem .9rem .6rem;}
+.gimg {width:100%; height:170px; border-radius:18px; object-fit:cover; display:block; margin-bottom:.6rem;}
+.gtitle {font-weight:700; padding:0 .4rem; color:var(--dark) !important;}
+.gcap {font-size:.84rem; opacity:.8; padding:.1rem .4rem 0 .4rem;}
+
 /* Contact */
 .contact {display:flex; gap:1rem; flex-wrap:wrap;}
 .ccard {flex:1; min-width:210px; padding:1.1rem 1.3rem; border-radius:26px; background:var(--dark);
@@ -258,6 +278,7 @@ st.markdown(
     <a href="#projects" target="_self">ผลงาน</a>
     <a href="#experience" target="_self">ประสบการณ์</a>
     <a href="#education" target="_self">การศึกษา</a>
+    <a href="#activities" target="_self">กิจกรรม</a>
     <a href="#contact" target="_self">ติดต่อ</a>
   </div>
 </div>
@@ -381,6 +402,24 @@ st.markdown(H(rows_html(EXPERIENCE)), unsafe_allow_html=True)
 # ---------- Education ----------
 st.markdown(pill("education", "ประวัติการศึกษา"), unsafe_allow_html=True)
 st.markdown(H(rows_html(EDUCATION)), unsafe_allow_html=True)
+
+# ---------- Activities ----------
+st.markdown(pill("activities", "กิจกรรมและจิตอาสา"), unsafe_allow_html=True)
+groups = {}
+for a in ACTIVITIES:
+    groups.setdefault(a.get("group", "กิจกรรม"), []).append(a)
+for g, items in groups.items():
+    cards = ""
+    for a in items:
+        src = img_src(a.get("image", ""))
+        pic = (
+            f"<img class='gimg' src='{src}'>"
+            if src
+            else "<div class='gimg ph'><big>🖼️</big>ใส่รูปที่ \"image\"</div>"
+        )
+        cap = f"<div class='gcap'>{esc(a['caption'])}</div>" if a.get("caption") else ""
+        cards += f"<div class='gitem'>{pic}<div class='gtitle'>{esc(a['title'])}</div>{cap}</div>"
+    st.markdown(H(f"<div class='gtag'>{esc(g)}</div><div class='gallery'>{cards}</div>"), unsafe_allow_html=True)
 
 # ---------- Contact ----------
 st.markdown(pill("contact", "ติดต่อ"), unsafe_allow_html=True)
