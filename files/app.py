@@ -10,23 +10,30 @@ BASE = Path(__file__).parent
 #  ✏️ แก้ไขข้อมูลของคุณตรงนี้ส่วนเดียว แล้วเว็บจะอัปเดตเอง
 # ============================================================
 PROFILE = {
-    "name": "Natthaphon Yaowalak",
-    "title": "ตำแหน่ง / สิ่งที่คุณทำ เช่น Data Analyst",
-    "tagline": "ประโยคสั้น ๆ แนะนำตัวคุณ",
-    "photo": "",  # ชื่อไฟล์รูป เช่น "me.jpg" (วางไว้ข้าง app.py) หรือ URL — เว้นว่างได้
+    "name": "ณัฐพล เยาวลักษณ์",
+    "title": "Computer Engineering Graduate · สนใจตำแหน่ง Technical Support Engineer",
+    "tagline": "จบวิศวกรรมคอมพิวเตอร์ มหาวิทยาลัยนครพนม ชอบทำงานลุยๆ ออกนอกสถานที่ มีความรับผิดชอบ พร้อมรับความรู้ใหม่ๆ ตลอดเวลา",
+    "photo": "me.jpg",  # ชื่อไฟล์รูป (วางไว้ข้าง app.py) หรือ URL — เว้นว่างได้
     "about": (
-        "เขียนแนะนำตัวเองที่นี่ 2-4 ประโยค เช่น ประสบการณ์ ความสนใจ "
-        "และสิ่งที่คุณกำลังมองหา"
+        "จบจากคณะวิศวกรรมศาสตร์ สาขาวิศวกรรมคอมพิวเตอร์ มหาวิทยาลัยนครพนม "
+        "สนใจสมัครงานในตำแหน่ง Technical Support Engineer "
+        "ชอบทำงานลุยๆ ออกนอกสถานที่ มีความรับผิดชอบ พร้อมรับความรู้ใหม่ๆ ตลอดเวลา"
     ),
     "about_photo": "",  # รูปประกอบส่วนเกี่ยวกับฉัน (เว้นว่างได้)
     "resume_url": "",   # ลิงก์เรซูเม่ (เว้นว่างได้)
 }
 
-# ตัวเลขคือระดับความเชี่ยวชาญ 0-100
+# ใส่เป็นรายการชื่อ = แสดงเป็นป้าย
+# ถ้าอยากได้แถบระดับ ให้ใส่เป็นตัวเลข 0-100 เช่น {"Python": 80}
 SKILLS = {
-    "Programming": {"Python": 80, "SQL": 65, "JavaScript": 50},
-    "Tools": {"Git": 70, "Excel": 75, "Figma": 40},
-    "Soft skills": {"Communication": 80, "Teamwork": 85},
+    "ซอฟต์แวร์": ["Microsoft Office (พื้นฐาน)", "VS Code", "YOLO", "Cisco Packet Tracer"],
+    "ทักษะการทำงาน": [
+        "ใช้งานโปรแกรมคอมพิวเตอร์ได้ดี",
+        "การสื่อสาร",
+        "การทำงานเป็นทีม",
+        "ความอดทน",
+        "มีวินัย",
+    ],
 }
 
 PROJECTS = [
@@ -38,22 +45,48 @@ PROJECTS = [
         "image": "",  # ชื่อไฟล์รูปตัวอย่างผลงาน เช่น "project1.png"
         "pdf": "project.pdf",
     },
+]
+
+# เรียงจากล่าสุดไปเก่าสุด
+EXPERIENCE = [
     {
-        "name": "ชื่อโปรเจกต์ 2",
-        "description": "อธิบายโปรเจกต์ที่สอง",
-        "tags": ["SQL", "Dashboard"],
-        "link": "",
-        "image": "",
-        "pdf": "",
+        "role": "Admin O2O",
+        "org": "บริษัท ซีพี แอ็กซ์ตร้า จำกัด (มหาชน)",
+        "period": "ก.ค. 2567 – ม.ค. 2568",
+        "detail": "ดูแลระบบออเดอร์ออนไลน์ (แอปโลตัส) · แก้ปัญหา order error และ payment issue ให้ผู้ใช้งานผ่านระบบหลังบ้าน · ประสานงานกับลูกค้าและสาขา",
+    },
+    {
+        "role": "นักศึกษาฝึกงาน",
+        "org": "บริษัท ไอชิพ เซอร์วิส จำกัด",
+        "period": "เม.ย. 2565 – มิ.ย. 2565",
+        "detail": "พัฒนาแอปพลิเคชันสำหรับลงชื่อเข้างาน · พัฒนาด้าน Backend ของแอปพลิเคชัน",
+    },
+    {
+        "role": "นักศึกษาฝึกงาน",
+        "org": "ร้านประสิทธิแอร์",
+        "period": "เม.ย. 2561 – มิ.ย. 2561",
+        "detail": "ติดตั้งและซ่อมแซมเครื่องใช้ไฟฟ้าและระบบไฟฟ้าภายในบ้าน",
     },
 ]
 
-EXPERIENCE = [
+EDUCATION = [
     {
-        "role": "ตำแหน่ง",
-        "org": "บริษัท / มหาวิทยาลัย",
-        "period": "2023 – ปัจจุบัน",
-        "detail": "สิ่งที่คุณทำและความสำเร็จหลัก",
+        "role": "ปริญญาตรี สาขาวิศวกรรมคอมพิวเตอร์",
+        "org": "มหาวิทยาลัยนครพนม",
+        "period": "2568",
+        "detail": "",
+    },
+    {
+        "role": "ประกาศนียบัตรวิชาชีพชั้นสูง (ปวส.) สาขาวิชาอิเล็กทรอนิกส์",
+        "org": "วิทยาลัยธาตุพนม",
+        "period": "2563",
+        "detail": "",
+    },
+    {
+        "role": "ระดับมัธยมศึกษา",
+        "org": "โรงเรียนอุ่นเหม้าประชาสรรค์",
+        "period": "2560",
+        "detail": "",
     },
 ]
 
@@ -120,7 +153,7 @@ header[data-testid="stHeader"] {display:none;}
 .hero h1 {font-size:2.6rem; font-weight:800; line-height:1.1; margin:0 0 .4rem 0; color:#fff;}
 .hero .sub {font-size:1.2rem; opacity:.92; margin-bottom:.4rem;}
 .hero .tag-line {opacity:.85;}
-.avatar {width:190px; height:190px; border-radius:50%; object-fit:cover; flex-shrink:0;
+.avatar {width:190px; height:190px; border-radius:50%; object-fit:cover; object-position:center 15%; flex-shrink:0;
   border:4px solid rgba(255,255,255,.7); background:rgba(255,255,255,.15);
   display:flex; align-items:center; justify-content:center; text-align:center;
   font-size:2.6rem; line-height:1.3;}
@@ -200,6 +233,7 @@ st.markdown(
     <a href="#skills" target="_self">ทักษะ</a>
     <a href="#projects" target="_self">ผลงาน</a>
     <a href="#experience" target="_self">ประสบการณ์</a>
+    <a href="#education" target="_self">การศึกษา</a>
     <a href="#contact" target="_self">ติดต่อ</a>
   </div>
 </div>
@@ -266,11 +300,14 @@ st.markdown(
 st.markdown("<div id='skills' class='anchor'></div><div class='sec-title'>ทักษะ</div>", unsafe_allow_html=True)
 cols = st.columns(len(SKILLS))
 for col, (group, items) in zip(cols, SKILLS.items()):
-    rows = "".join(
-        f"<div class='skill-row'><span>{esc(name)}</span><span>{int(level)}%</span></div>"
-        f"<div class='bar'><i style='width:{max(0, min(100, int(level)))}%'></i></div>"
-        for name, level in items.items()
-    )
+    if isinstance(items, dict):
+        rows = "".join(
+            f"<div class='skill-row'><span>{esc(name)}</span><span>{int(level)}%</span></div>"
+            f"<div class='bar'><i style='width:{max(0, min(100, int(level)))}%'></i></div>"
+            for name, level in items.items()
+        )
+    else:
+        rows = tags_html(items)
     col.markdown(
         H(f"<div class='skill-card'><h4>{esc(group)}</h4>{rows}</div>"),
         unsafe_allow_html=True,
@@ -279,7 +316,7 @@ for col, (group, items) in zip(cols, SKILLS.items()):
 # ---------- Projects ----------
 st.markdown("<div id='projects' class='anchor'></div><div class='sec-title'>ผลงาน</div>", unsafe_allow_html=True)
 for i in range(0, len(PROJECTS), 2):
-    row = st.columns(2)
+    row = st.columns(len(PROJECTS[i : i + 2]))
     for col, p in zip(row, PROJECTS[i : i + 2]):
         with col.container(border=True):
             src = img_src(p.get("image", ""))
@@ -325,6 +362,15 @@ items = "".join(
     for e in EXPERIENCE
 )
 st.markdown(H(f"<div class='timeline'>{items}</div>"), unsafe_allow_html=True)
+
+# ---------- Education ----------
+st.markdown("<div id='education' class='anchor'></div><div class='sec-title'>การศึกษา</div>", unsafe_allow_html=True)
+edu_items = "".join(
+    f"<div class='titem'><div class='period'>{esc(e['period'])}</div>"
+    f"<div class='role'>{esc(e['role'])}</div><div class='org'>{esc(e['org'])}</div></div>"
+    for e in EDUCATION
+)
+st.markdown(H(f"<div class='timeline'>{edu_items}</div>"), unsafe_allow_html=True)
 
 # ---------- Contact ----------
 st.markdown("<div id='contact' class='anchor'></div><div class='sec-title'>ติดต่อ</div>", unsafe_allow_html=True)
